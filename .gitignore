@@ -1,0 +1,20 @@
+# Build
+build/
+cmake-build-*/
+
+# Managed components
+managed_components/
+
+# IDE
+.vscode/
+.idea/
+
+# ESP-IDF
+sdkconfig.old
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

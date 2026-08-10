@@ -1,0 +1,11 @@
+| ESP32 | Module |
+|--------|--------|
+| GPIO21 | LCD SDA |
+| GPIO22 | LCD SCL |
+| GPIO18 | DS1302 CE |
+| GPIO19 | DS1302 IO |
+| GPIO23 | DS1302 CLK |
+| GPIO13 | Minute + |
+| GPIO33 | Minute - |
+| GPIO32 | Hour + |
+| GPIO34 | Hour - |
