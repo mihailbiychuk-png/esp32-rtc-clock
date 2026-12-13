@@ -65,6 +65,18 @@ main/
 
 ---
 
+## Unique Schematics
+
+<p align="center">
+  <a href="docs/esp32-wroom-rtc-clock.pdf">
+    <img src="docs/images/schematics.svg" width="650" alt="Принципиальная схема">
+  </a>
+  <br>
+  <em>Link For full-fledged PDF</em>
+</p>
+
+---
+
 ## Photos
 
 ### Prototype
