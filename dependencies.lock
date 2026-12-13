@@ -115,6 +115,6 @@ direct_dependencies:
 - esp-idf-lib/i2cdev
 - esp-idf-lib/pcf8574
 - idf
-manifest_hash: 09c98f04d36eb4ca8a9b9ebf1689a1acf1eab3167511c8d1f7d4b1974eb73017
+manifest_hash: 7503918b0f8539c9ccb6bc8d0c8338bc119f97711ee1cf96e08f4bd5583f714e
 target: esp32
 version: 2.0.0
